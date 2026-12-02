@@ -1,7 +1,7 @@
 # ucode Navigation Map
 
 > **Contains:** Headers and function signatures for ucode.
-> **Generated:** 2026-11-01T18:18:06.554594+00:00
+> **Generated:** 2026-12-02T11:34:44.747104+00:00
 
 ---
 

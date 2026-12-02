@@ -1,18 +1,18 @@
 ---
 module: ucode
-total_token_count: 97566
+total_token_count: 97642
 section_count: 14
 is_monolithic: false
 is_sharded_part: true
 part_number: 1
 part_count: 2
-generated: '2026-11-01T18:18:06.554594+00:00'
+generated: '2026-12-02T11:34:44.747104+00:00'
 ---
 
 # ucode Bundled Reference (Part 1 of 2)
 
 > **Contains:** 14 documents
-> **Tokens:** ~97566 (cl100k_base)
+> **Tokens:** ~97642 (cl100k_base)
 > **Index:** [./bundled-reference.md](./bundled-reference.md)
 
 ---
@@ -390,8 +390,9 @@ test();               // Starts debugger, breaking before `print(…)`
 | [source] | `string` | The original regex source pattern. Only applicable to `regexp` values. |
 | [icase] | `boolean` | Whether the compiled regex has the `i` (ignore case) flag set. Only applicable to `regexp` values. |
 | [global] | `boolean` | Whether the compiled regex has the `g` (global) flag set. Only applicable to `regexp` values. |
-| [newline] | `boolean` | Whether the compiled regex has the `s` (single line) flag set. Only applicable to `regexp` values. |
-| [nsub] | `number` | The amount of capture groups within the regular expression. Only applicable to `regexp` values. |
+| [newline] | `boolean` | Whether the compiled regex has the `s` (single line) flag set, which makes the dot operator match newlines. Only applicable to `regexp` values. |
+| [multiline] | `boolean` | Whether the compiled regex has the `m` (multi line) flag set, which makes `^` and `$` match at line boundaries. Only applicable to `regexp` values. |
+| [nsub] | `number` | The amount of capture groups within the regular expression, as written; the groups the preprocessing introduces on behalf of the `m` flag are not counted. Only applicable to `regexp` values. |
 | [name] | `string` | The name of the non-anonymous function. Only applicable to `cfunction` and `closure` values. Set to `null` for anonymous function values. |
 | [arrow] | `boolean` | Indicates whether the ucode function value is an arrow function. Only applicable to `closure` values. |
 | [module] | `boolean` | Indicates whether the ucode function value is a module entry point. Only applicable to `closure` values. |

@@ -1,12 +1,12 @@
 # ucode module
 > ucode scripting language: standard library, runtime modules (fs, ubus, uci, uloop, nl80211, rtnl), and C API.
-> **Total Context:** ~115512 tokens
+> **Total Context:** ~115588 tokens
 
 ## Recommended Entry Points
 
 - [map.md](./map.md): Structural map for ucode that prioritizes quick orientation and symbol discovery. (~7630 tokens, l3-skeleton)
 - [bundled-reference.md](./bundled-reference.md): Sharded complete reference index for ucode with links to smaller part files. (~200 tokens, l4-monolith)
-- [bundled-reference.part-01.md](./bundled-reference.part-01.md): Part 1 of the sharded complete reference for ucode when the full module exceeds the token budget. (~97862 tokens, l4-monolith-part)
+- [bundled-reference.part-01.md](./bundled-reference.part-01.md): Part 1 of the sharded complete reference for ucode when the full module exceeds the token budget. (~97938 tokens, l4-monolith-part)
 - [bundled-reference.part-02.md](./bundled-reference.part-02.md): Part 2 of the sharded complete reference for ucode when the full module exceeds the token budget. (~18071 tokens, l4-monolith-part)
 
 ## Tooling Surfaces
@@ -15,7 +15,7 @@
 
 ## Source Documents
 
-- [c_source-api-module-debug.md](./chunked-reference/c_source-api-module-debug.md): Provides runtime introspection and tracing utilities for ucode scripts. (~4810 tokens, l2-source)
+- [c_source-api-module-debug.md](./chunked-reference/c_source-api-module-debug.md): Provides runtime introspection and tracing utilities for ucode scripts. (~4886 tokens, l2-source)
 - [c_source-api-module-digest.md](./chunked-reference/c_source-api-module-digest.md): Provides cryptographic hash and HMAC computation for ucode. (~1833 tokens, l2-source)
 - [c_source-api-module-fs.md](./chunked-reference/c_source-api-module-fs.md): Provides POSIX-style filesystem access for ucode scripts. (~11343 tokens, l2-source)
 - [c_source-api-module-io.md](./chunked-reference/c_source-api-module-io.md): Provides buffered I/O stream primitives for ucode. (~4061 tokens, l2-source)

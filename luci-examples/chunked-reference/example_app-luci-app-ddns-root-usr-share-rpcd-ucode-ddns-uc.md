@@ -4,7 +4,7 @@ module: luci-examples
 origin_type: example_app
 token_count: 2857
 source_file: L1-raw/luci-examples/example_app-luci-app-ddns-root-usr-share-rpcd-ucode-ddns-uc.md
-last_pipeline_run: '2026-11-01T18:17:43.472245+00:00'
+last_pipeline_run: '2026-12-02T11:34:21.033499+00:00'
 source_commit: unknown
 source_url: https://github.com/openwrt/luci/blob/unknown/applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc
 source_locator: applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc
@@ -20,7 +20,7 @@ ai_related_topics:
 
 > **Source:** [https://github.com/openwrt/luci/blob/unknown/applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc](https://github.com/openwrt/luci/blob/unknown/applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc)
 > **Kind:** example_app | **Commit:** unknown | **Method:** normalized
-> **Normalized:** 2026-11-01
+> **Normalized:** 2026-12-02
 
 # ddns.uc
 ```ucode

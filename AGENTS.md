@@ -32,5 +32,5 @@ Check `[module]/AGENTS.md` before beginning work on a specific subsystem.
 
 ## Current Context
 - **Module Count:** 9
-- **Total Token Count:** ~500089
+- **Total Token Count:** ~500857
 - **Indexed Symbols:** 543

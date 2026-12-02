@@ -4,7 +4,7 @@ module: ucode
 origin_type: c_source
 token_count: 6700
 source_file: L1-raw/ucode/c_source-api-module-serial.md
-last_pipeline_run: '2026-11-01T18:17:43.472245+00:00'
+last_pipeline_run: '2026-12-02T11:34:21.033499+00:00'
 source_commit: unknown
 source_url: https://github.com/nicowillis/ucode/blob/unknown/lib/serial.c
 source_locator: lib/serial.c
@@ -13,7 +13,7 @@ language: c
 
 > **Source:** [https://github.com/nicowillis/ucode/blob/unknown/lib/serial.c](https://github.com/nicowillis/ucode/blob/unknown/lib/serial.c)
 > **Kind:** c_source | **Commit:** unknown | **Method:** normalized
-> **Normalized:** 2026-11-01
+> **Normalized:** 2026-12-02
 
 # ucode module: serial
 

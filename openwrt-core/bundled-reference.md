@@ -3,7 +3,7 @@ module: openwrt-core
 total_token_count: 24360
 section_count: 7
 is_monolithic: true
-generated: '2026-11-01T18:18:06.554594+00:00'
+generated: '2026-12-02T11:34:44.747104+00:00'
 ---
 
 # openwrt-core Bundled Reference
@@ -534,7 +534,7 @@ $ git format-patch -p -k --no-renames --no-binary -o $OPENWRT_ROOT/package/boot/
 
 | Field | Value |
 |---|---|
-| Version | 2026.04 |
+| Version | 2026.10 |
 | Maintainer | Zoltan HERPAI <wigyori@uid0.hu> |
 
 
@@ -673,7 +673,7 @@ The $(2) requires board-specific, reference ("cal") data that is not yet present
 
 | Field | Value |
 |---|---|
-| Version | 20261019 |
+| Version | 20261124 |
 | Maintainer | Felix Fietkau <nbd@nbd.name> |
 | Source URL | @KERNEL/linux/kernel/firmware |
 
@@ -987,7 +987,7 @@ CFE RAM binaries for bcm63xx.
 
 | Field | Value |
 |---|---|
-| Version | 9.016.01 |
+| Version | 9.018.00 |
 | License | GPLv2 |
 | Maintainer | Alvaro Fernandez Rojas <noltari@gmail.com> include $(INCLUDE_DIR)/[kernel.mk](../openwrt-core/chunked-reference/makefile_meta-include-mk.md) include $(INCLUDE_DIR)/[package.mk](../openwrt-core/chunked-reference/makefile_meta-include-mk.md) define KernelPackage/r8125 SUBMENU:=Network Devices TITLE:=Realtek RTL8125 PCI 2.5 Gigabit |
 | Source URL | https://github.com/openwrt/rtl8125/releases/download/$(PKG_VERSION) |
@@ -1000,7 +1000,7 @@ CFE RAM binaries for bcm63xx.
 
 | Field | Value |
 |---|---|
-| Version | 10.016.00 |
+| Version | 10.018.00 |
 | License | GPLv2 |
 | Maintainer | Alvaro Fernandez Rojas <noltari@gmail.com> include $(INCLUDE_DIR)/[kernel.mk](../openwrt-core/chunked-reference/makefile_meta-include-mk.md) include $(INCLUDE_DIR)/[package.mk](../openwrt-core/chunked-reference/makefile_meta-include-mk.md) define KernelPackage/r8126 SUBMENU:=Network Devices TITLE:=Realtek RTL8126 PCI 5 Gigabit E |
 | Source URL | https://github.com/openwrt/rtl8126/releases/download/$(PKG_VERSION) |
@@ -1013,7 +1013,7 @@ CFE RAM binaries for bcm63xx.
 
 | Field | Value |
 |---|---|
-| Version | 11.015.00 |
+| Version | 11.017.02 |
 | License | GPLv2 |
 | Maintainer | Alvaro Fernandez Rojas <noltari@gmail.com> include $(INCLUDE_DIR)/[kernel.mk](../openwrt-core/chunked-reference/makefile_meta-include-mk.md) include $(INCLUDE_DIR)/[package.mk](../openwrt-core/chunked-reference/makefile_meta-include-mk.md) define KernelPackage/r8127 SUBMENU:=Network Devices TITLE:=Realtek RTL8127 PCI 10 Gigabit  |
 | Source URL | https://github.com/openwrt/rtl8127/releases/download/$(PKG_VERSION) |
@@ -1026,7 +1026,7 @@ CFE RAM binaries for bcm63xx.
 
 | Field | Value |
 |---|---|
-| Version | 8.056.02 |
+| Version | 8.057.00 |
 | License | GPLv2 |
 | Maintainer | Alvaro Fernandez Rojas <noltari@gmail.com> include $(INCLUDE_DIR)/[kernel.mk](../openwrt-core/chunked-reference/makefile_meta-include-mk.md) include $(INCLUDE_DIR)/[package.mk](../openwrt-core/chunked-reference/makefile_meta-include-mk.md) define KernelPackage/r8168 SUBMENU:=Network Devices TITLE:=Realtek RTL8168 PCI Gigabit Eth |
 | Source URL | https://github.com/openwrt/rtl8168/releases/download/$(PKG_VERSION) |
@@ -1547,7 +1547,7 @@ $(call Package/mbedtls/Default/description) This package contains the mbedtls li
 
 | Field | Value |
 |---|---|
-| Version | 3.6.7 |
+| Version | 3.6.8 |
 | License | GPL-2.0-or-later |
 | Source URL | https://github.com/Mbed-TLS/$(PKG_NAME)/releases/download/$(PKG_NAME)-$(PKG_VERSION) |
 
@@ -2050,7 +2050,7 @@ BCM27xx scripts and simple applications. Replaces bcm27xx-userland scripts and a
 
 | Field | Value |
 |---|---|
-| Version | 2026.09.17 |
+| Version | 2026.11.16 |
 | License | BSD-3-Clause |
 | Source URL | https://github.com/raspberrypi/utils.git |
 

@@ -2,9 +2,9 @@
 title: OpenWrt Core Hotplug Events
 module: openwrt-hotplug
 origin_type: hotplug_event
-token_count: 1421
+token_count: 1422
 source_file: L1-raw/openwrt-hotplug/hotplug_event-netifd-hotplug-events.md
-last_pipeline_run: '2026-11-01T18:17:43.472245+00:00'
+last_pipeline_run: '2026-12-02T11:34:21.033499+00:00'
 source_commit: unknown
 source_url: https://github.com/openwrt/openwrt/blob/unknown/package/**/etc/hotplug.d/*
 source_locator: package/**/etc/hotplug.d/*
@@ -22,7 +22,7 @@ ai_related_topics:
 
 > **Source:** [https://github.com/openwrt/openwrt/blob/unknown/package/**/etc/hotplug.d/*](https://github.com/openwrt/openwrt/blob/unknown/package/**/etc/hotplug.d/*)
 > **Kind:** hotplug_event | **Commit:** unknown | **Method:** normalized
-> **Normalized:** 2026-11-01
+> **Normalized:** 2026-12-02
 
 # OpenWrt Core Hotplug Events
 
@@ -82,7 +82,7 @@ ai_related_topics:
 # Restart ath12k radios that take long time to initialize on boot
 
 [ "${ACTION}" = "add" ] || exit 0
-[ $(grep -c DRIVER=ath12k_pci /sys/$DEVPATH/device/uevent) -gt 0 ] || exit 0
+grep -qE "^DRIVER=ath12k(_wifi7)?_pci$" /sys/$DEVPATH/device/uevent || exit 0
 
 . /usr/share/libubox/jshn.sh
 

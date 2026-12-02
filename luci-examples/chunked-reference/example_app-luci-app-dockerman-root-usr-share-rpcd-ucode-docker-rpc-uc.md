@@ -2,9 +2,9 @@
 title: docker_rpc.uc
 module: luci-examples
 origin_type: example_app
-token_count: 5907
+token_count: 6134
 source_file: L1-raw/luci-examples/example_app-luci-app-dockerman-root-usr-share-rpcd-ucode-docker-rpc-uc.md
-last_pipeline_run: '2026-11-01T18:17:43.472245+00:00'
+last_pipeline_run: '2026-12-02T11:34:21.033499+00:00'
 source_commit: unknown
 source_url: https://github.com/openwrt/luci/blob/unknown/applications/luci-app-dockerman/root/usr/share/rpcd/ucode/docker_rpc.uc
 source_locator: applications/luci-app-dockerman/root/usr/share/rpcd/ucode/docker_rpc.uc
@@ -21,7 +21,7 @@ ai_related_topics:
 
 > **Source:** [https://github.com/openwrt/luci/blob/unknown/applications/luci-app-dockerman/root/usr/share/rpcd/ucode/docker_rpc.uc](https://github.com/openwrt/luci/blob/unknown/applications/luci-app-dockerman/root/usr/share/rpcd/ucode/docker_rpc.uc)
 > **Kind:** example_app | **Commit:** unknown | **Method:** normalized
-> **Normalized:** 2026-11-01
+> **Normalized:** 2026-12-02
 
 # docker_rpc.uc
 ```ucode
@@ -125,6 +125,23 @@ function coerce_values_to_string(obj) {
 		obj[k]=v;
 	}
 	return obj;
+};
+
+// Parse the docker multiplexed stream format, https://docs.docker.com/reference/api/engine/version/v1.43/#stream-format
+function parse_multiplexed_stream(buffer) {
+	let output = [];
+
+	while (length(buffer) > 0) {
+		if (length(buffer) < 8) break; // Not enough data for header
+		let stream_type = ord(buffer, 0);
+		let payload_length = ord(buffer, 4) << 24 | ord(buffer, 5) << 16 | ord(buffer, 6) << 8 | ord(buffer, 7);
+		if (length(buffer) < 8 + payload_length) break; // Not enough data for payload
+		let payload = substr(buffer, 8, payload_length);
+		push(output, { type: stream_type, payload: payload });
+		buffer = substr(buffer, 8 + payload_length);
+	}
+
+	return output;
 };
 
 function call_docker(method, path, options) {
@@ -304,6 +321,8 @@ function call_docker(method, path, options) {
 		} else {
 			response_body = data;
 		}
+	} else if (response_headers['content-type'] === 'application/vnd.docker.multiplexed-stream' && response_body) {
+		response_body = parse_multiplexed_stream(response_body);
 	}
 
 	return {

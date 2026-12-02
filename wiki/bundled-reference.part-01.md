@@ -1,18 +1,18 @@
 ---
 module: wiki
-total_token_count: 99196
+total_token_count: 99223
 section_count: 49
 is_monolithic: false
 is_sharded_part: true
 part_number: 1
 part_count: 2
-generated: '2026-11-01T18:18:06.554594+00:00'
+generated: '2026-12-02T11:34:44.747104+00:00'
 ---
 
 # wiki Bundled Reference (Part 1 of 2)
 
 > **Contains:** 49 documents
-> **Tokens:** ~99196 (cl100k_base)
+> **Tokens:** ~99223 (cl100k_base)
 > **Index:** [./bundled-reference.md](./bundled-reference.md)
 
 ---
@@ -3836,7 +3836,7 @@ The [umdns](/packages/pkgdata/umdns) package provides a compact implementation o
 
 ### Configuration
 
-**I NEED HELP NAILING DOWN THE DEFAULT, AND THE [CORRECT](../cookbook/chunked-reference/ucode-rpcd-service-pattern.md) DESCRIPTION OF ALL THE FOLLOWING LINES**
+**I NEED HELP NAILING DOWN THE DEFAULT, AND THE [CORRECT](../cookbook/chunked-reference/uci-read-write-from-ucode.md) DESCRIPTION OF ALL THE FOLLOWING LINES**
 
 **Hostname:** `umdns` advertises the hostname that is present in `/etc/config/system`.
 
@@ -4582,7 +4582,7 @@ If you are familiar with GNU/Linux systems, you should find your way around pret
 
 You might have read that OpenWrt is a **GNU/Linux distribution** (or “distro”) aimed at embedded devices.
 A GNU/Linux **distribution** is a project that creates and maintains *packages*, used with a Linux kernel to create a GNU/Linux operating system tailored to users’ needs.
-A **package** is a compressed archive containing a program, a [library](https://en.wikipedia.org/wiki/Library_(computing)) or some scripts, its accompanying configuration files and also information used to integrate it in the operating system. These packages are handled by a **package manager** (opkg in OpenWrt); a program that downloads/opens/installs/uninstalls the packages.
+A **package** is a compressed archive containing a program, a [library](https://en.wikipedia.org/wiki/Library_(computing)) or some scripts, its accompanying configuration files and also information used to integrate it in the operating system. These packages are handled by a **package manager** (apk in OpenWrt); a program that downloads/opens/installs/uninstalls the packages.
 So, an OpenWrt firmware is made by assembling packages around a Linux kernel.
 
 Each package is compiled separately, and when all are done the needed packages are “installed” in a temporary directory that will then be the compressed-read-only [SquashFS](https://en.wikipedia.org/wiki/SquashFS) partition in the device firmware.
@@ -4621,7 +4621,7 @@ These are official package feeds:
 
 Being “official feeds”, the packages therein will be compiled and offered by the official download server, but they are not technically OpenWrt proper, they are community-maintained. The “package feed” system is designed to allow easy addition of your own custom feeds to your own custom firmware images, but of course you will have to compile them and host them on your own servers.
 
-If you look at the built packages [here](https://downloads.openwrt.org/releases/21.02.1/packages/x86_64/) on the download server (this is the same server opkg uses to download packages in a live OpenWrt system), they are divided by feed name, packages in “base” come from the main repository, and also from main repository are packages that are found in target-specific directories, for example [here](https://downloads.openwrt.org/releases/24.10.1/packages/x86_64/packages/) what you see are mostly drivers like kmod-\*.
+If you look at the built packages [here](https://downloads.openwrt.org/releases/21.02.1/packages/x86_64/) on the download server (this is the same server apk uses to download packages in a live OpenWrt system), they are divided by feed name, packages in “base” come from the main repository, and also from main repository are packages that are found in target-specific directories, for example [here](https://downloads.openwrt.org/releases/24.10.1/packages/x86_64/packages/) what you see are mostly drivers like kmod-\*.
 
 ## Package Versions
 
@@ -7791,11 +7791,12 @@ An embedded bootloader fulfills the same functionality as the [BIOS](https://en.
 - [Adam2](/docs/techref/bootloader/adam2) proprietary for AR7/UR8
   - [pspboot](/docs/techref/bootloader/pspboot) proprietary the only slightly compatible successor of Adam2.
 - [brnboot](/docs/techref/bootloader/brnboot) unknown sometimes called AMAZON Loader.
-- [bootbase](/docs/techref/bootloader/bootbase) unknown used by the ZyXEL Prestige 660HW-xx and Prestige 660M-xx devices (and probably other ZyXEL products). <http://www.ixo.de/info/zyxel_uclinux/>
+- [bootbase](/docs/techref/bootloader/bootbase) + zLoader unknown used by the ZyXEL Prestige 660HW-xx and Prestige 660M-xx devices (and probably other ZyXEL products). <http://www.ixo.de/info/zyxel_uclinux/>
 - [jboot](/docs/techref/bootloader/jboot) unknown
 - [myloader](/docs/techref/bootloader/myloader) unknown
 - [pp_boot](/docs/techref/bootloader/pp_boot) unknown
 - [tcBoot](/docs/techref/bootloader/tcBoot) unknown used by EcoNet and Airoha devices.
+- [bismarck](/docs/techref/bootloader/bismarck) unknown used by Realtek devices.
 - [yamon](/docs/techref/bootloader/yamon) unknown by [Imagination Technology](https://en.wikipedia.org/wiki/Imagination Technology); the Linux kernel can only be booted when it is in SREC format.
 - [Breed](/docs/techref/bootloader/Breed) - Breed booatloader
 - [bl-mt798x](/docs/techref/bootloader/bl-mt798x) - ATF and u-boot for mt798x-based routers

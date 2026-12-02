@@ -4,7 +4,7 @@ module: luci-examples
 origin_type: example_app
 token_count: 832
 source_file: L1-raw/luci-examples/example_app-luci-app-example-htdocs-luci-static-resources-view-example-file-jsonmap-js.md
-last_pipeline_run: '2026-11-01T18:17:43.472245+00:00'
+last_pipeline_run: '2026-12-02T11:34:21.033499+00:00'
 source_commit: unknown
 source_url: https://github.com/openwrt/luci/blob/unknown/applications/luci-app-example/htdocs/luci-static/resources/view/example/file-jsonmap.js
 source_locator: applications/luci-app-example/htdocs/luci-static/resources/view/example/file-jsonmap.js
@@ -13,7 +13,7 @@ language: javascript
 
 > **Source:** [https://github.com/openwrt/luci/blob/unknown/applications/luci-app-example/htdocs/luci-static/resources/view/example/file-jsonmap.js](https://github.com/openwrt/luci/blob/unknown/applications/luci-app-example/htdocs/luci-static/resources/view/example/file-jsonmap.js)
 > **Kind:** example_app | **Commit:** unknown | **Method:** normalized
-> **Normalized:** 2026-11-01
+> **Normalized:** 2026-12-02
 
 # file-jsonmap.js
 ```javascript

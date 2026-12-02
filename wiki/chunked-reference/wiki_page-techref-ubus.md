@@ -4,7 +4,7 @@ module: wiki
 origin_type: wiki_page
 token_count: 6904
 source_file: L1-raw/wiki/wiki_page-techref-ubus.md
-last_pipeline_run: '2026-11-01T18:17:43.472245+00:00'
+last_pipeline_run: '2026-12-02T11:34:21.033499+00:00'
 source_url: https://openwrt.org/docs/techref/ubus
 language: text
 ai_summary: Explains the OpenWrt ubus inter-process communication bus, which provides a Unix-socket-based RPC mechanism for daemons to expose services and receive method calls. Covers ubus object and method registration, the ubusd broker, ubus_context lifecycle, blob_buf message encoding, ubus_lookup, ubus_invoke, ubus_register_event_handler, and the acl JSON permission system.
@@ -21,7 +21,7 @@ ai_related_topics:
 
 > **Source:** [https://openwrt.org/docs/techref/ubus](https://openwrt.org/docs/techref/ubus)
 > **Kind:** wiki_page | **Method:** scraped
-> **Normalized:** 2026-11-01
+> **Normalized:** 2026-12-02
 
 # ubus (OpenWrt micro bus architecture)
 

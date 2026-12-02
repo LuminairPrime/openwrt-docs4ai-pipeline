@@ -2,9 +2,9 @@
 title: procd init.d API Reference
 module: procd
 origin_type: header_api
-token_count: 367
+token_count: 396
 source_file: L1-raw/procd/header_api-procd-api.md
-last_pipeline_run: '2026-11-01T18:17:43.472245+00:00'
+last_pipeline_run: '2026-12-02T11:34:21.033499+00:00'
 source_commit: unknown
 source_url: https://github.com/openwrt/openwrt/blob/unknown/package/system/procd/files/procd.sh
 source_locator: package/system/procd/files/procd.sh
@@ -22,7 +22,7 @@ ai_related_topics:
 
 > **Source:** [https://github.com/openwrt/openwrt/blob/unknown/package/system/procd/files/procd.sh](https://github.com/openwrt/openwrt/blob/unknown/package/system/procd/files/procd.sh)
 > **Kind:** header_api | **Commit:** unknown | **Method:** normalized
-> **Normalized:** 2026-11-01
+> **Normalized:** 2026-12-02
 
 # procd init.d API Reference
 
@@ -40,6 +40,7 @@ Add an instance to the service described by the previous procd_open_service call
 procd_set_param(type, [value...])
 Available types:
 command: command line (array).
+workdir: working directory
 respawn info: array with 3 values $fail_threshold $restart_timeout $max_fail
 env: environment variable (passed to the process)
 data: arbitrary name/value pairs for detecting config changes (table)
@@ -62,4 +63,69 @@ procd_kill(service, [instance]):
 Kill a service instance (or all instances)
 procd_send_signal(service, [instance], [signal])
 Send a signal to a service instance (or all instances)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+uvol registers its volumes with blockd, at /tmp/run/uvol/<name>
 ```

@@ -1,15 +1,15 @@
 ---
 module: procd
-total_token_count: 367
+total_token_count: 396
 section_count: 1
 is_monolithic: true
-generated: '2026-11-01T18:18:06.554594+00:00'
+generated: '2026-12-02T11:34:44.747104+00:00'
 ---
 
 # procd Bundled Reference
 
 > **Contains:** 1 documents concatenated
-> **Tokens:** ~367 (cl100k_base)
+> **Tokens:** ~396 (cl100k_base)
 
 ---
 
@@ -29,6 +29,7 @@ Add an instance to the service described by the previous procd_open_service call
 procd_set_param(type, [value...])
 Available types:
 command: command line (array).
+workdir: working directory
 respawn info: array with 3 values $fail_threshold $restart_timeout $max_fail
 env: environment variable (passed to the process)
 data: arbitrary name/value pairs for detecting config changes (table)
@@ -51,4 +52,69 @@ procd_kill(service, [instance]):
 Kill a service instance (or all instances)
 procd_send_signal(service, [instance], [signal])
 Send a signal to a service instance (or all instances)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+uvol registers its volumes with blockd, at /tmp/run/uvol/<name>
 ```

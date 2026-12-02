@@ -1,15 +1,15 @@
 ---
 module: openwrt-hotplug
-total_token_count: 1421
+total_token_count: 1422
 section_count: 1
 is_monolithic: true
-generated: '2026-11-01T18:18:06.554594+00:00'
+generated: '2026-12-02T11:34:44.747104+00:00'
 ---
 
 # openwrt-hotplug Bundled Reference
 
 > **Contains:** 1 documents concatenated
-> **Tokens:** ~1421 (cl100k_base)
+> **Tokens:** ~1422 (cl100k_base)
 
 ---
 
@@ -71,7 +71,7 @@ generated: '2026-11-01T18:18:06.554594+00:00'
 # Restart ath12k radios that take long time to initialize on boot
 
 [ "${ACTION}" = "add" ] || exit 0
-[ $(grep -c DRIVER=ath12k_pci /sys/$DEVPATH/device/uevent) -gt 0 ] || exit 0
+grep -qE "^DRIVER=ath12k(_wifi7)?_pci$" /sys/$DEVPATH/device/uevent || exit 0
 
 . /usr/share/libubox/jshn.sh
 

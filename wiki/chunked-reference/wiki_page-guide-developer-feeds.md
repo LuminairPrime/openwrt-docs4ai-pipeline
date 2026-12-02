@@ -4,7 +4,7 @@ module: wiki
 origin_type: wiki_page
 token_count: 2684
 source_file: L1-raw/wiki/wiki_page-guide-developer-feeds.md
-last_pipeline_run: '2026-11-01T18:17:43.472245+00:00'
+last_pipeline_run: '2026-12-02T11:34:21.033499+00:00'
 source_url: https://openwrt.org/docs/guide-developer/feeds
 language: text
 ai_summary: OpenWrt Feeds are collections of packages that can be sourced from various locations, including remote servers and version control systems. They are essential for managing additional package build recipes in OpenWrt Buildroot, allowing for customization through a feed configuration file. The configuration is typically done in the `feeds.conf` or `feeds.conf.default` files, where each feed is defined by its method, name, and source. Supported feed methods include `src-git`, `src-bzr`, `src-hg`, and others, enabling diverse ways to retrieve package data.
@@ -25,7 +25,7 @@ ai_related_topics:
 
 > **Source:** [https://openwrt.org/docs/guide-developer/feeds](https://openwrt.org/docs/guide-developer/feeds)
 > **Kind:** wiki_page | **Method:** scraped
-> **Normalized:** 2026-11-01
+> **Normalized:** 2026-12-02
 
 # OpenWrt Feeds
 
